@@ -1,52 +1,82 @@
-# ATM Interface – Java Project
+\# Online Reservation System
 
-## Project Description
-The ATM Interface is a console-based Java application that simulates basic ATM banking operations. It allows users to log in securely and perform banking transactions through a menu-driven system.
 
-## Technologies Used
-- Java
-- Eclipse IDE
-- ArrayList
-- Object-Oriented Programming (OOP)
 
-## Features
-- User login with User ID and PIN
-- Maximum 3 login attempts
-- Check account balance
-- Deposit money
-- Withdraw money
-- Transfer money to another account
-- View transaction history
-- Exit the ATM system
+\## Project Description
 
-## Demo Login Details
+A Java Swing-based Online Reservation System that allows users to log in, book train tickets, view booking details, and cancel reservations using a unique PNR number.
 
-**Account 1**
-- User ID: user1
-- PIN: 1234
-- Account ID: 1001
-- Initial Balance: Rs. 10,000
 
-**Account 2**
-- User ID: user2
-- PIN: 5678
-- Account ID: 1002
-- Initial Balance: Rs. 5,000
 
-## Project Structure
+\## Technologies Used
 
-- Account.java – Manages account details and banking operations.
-- Transaction.java – Stores transaction information.
-- Bank.java – Manages bank accounts.
-- ATM.java – Handles login and ATM operations.
-- Main.java – Starts the ATM application.
+\- Java
 
-## How to Run
-1. Open the project in Eclipse IDE.
-2. Open Main.java.
-3. Right-click and select Run As → Java Application.
-4. Enter the demo User ID and PIN.
-5. Select an option from the ATM menu.
+\- Java Swing
 
-## Conclusion
-This project demonstrates basic banking operations using Java, classes, objects, ArrayList, methods and control statements.
+\- SQLite Database
+
+\- JDBC
+
+\- Eclipse IDE
+
+
+
+\## Features
+
+\- User Login Authentication
+
+\- Train Details Fetching
+
+\- Ticket Booking
+
+\- Automatic PNR Generation
+
+\- Booking Confirmation
+
+\- Ticket Cancellation using PNR
+
+\- Database Connectivity
+
+
+
+\## Demo Login
+
+\- Username: admin
+
+\- Password: 1234
+
+
+
+\## Sample Train Details
+
+\- 101 – Deccan Express
+
+\- 102 – Intercity Express
+
+\- 103 – Sinhagad Express
+
+
+
+\## Project Structure
+
+\- src – Java source files
+
+\- Reservation-Screenshots – Project output screenshots
+
+
+
+\## How to Run
+
+1\. Import the project into Eclipse.
+
+2\. Add the SQLite JDBC driver to the project build path.
+
+3\. Run Main.java.
+
+
+
+\## Developed As
+
+Oasis Infobyte Java Development Internship – Task 1
+
